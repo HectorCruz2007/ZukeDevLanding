@@ -441,3 +441,14 @@ a:focus-visible { outline: 2px solid #fff; outline-offset: 3px; border-radius: 4
     transition: opacity .3s, transform .3s var(--ease);
 }
 .toast.show { opacity: 1; transform: translate(-50%, 0); }
+/* ---------- Agregado por el CMS ---------- */
+a.main-blog { display: block; }
+a.small-blog { color: inherit; }
+.blog-cover-empty {
+    display: block;
+    background: linear-gradient(135deg, #55366a, #a264b2);
+    border-radius: .7rem;
+}
+.main-blog .blog-cover-empty { width: 100%; aspect-ratio: 4 / 3; }
+.small-blog .blog-cover-empty { flex: none; width: 14.6rem; height: 8.4rem; border-radius: .4rem; }
+.blogs-empty { font-size: 2rem; color: var(--text-soft); }
