@@ -14,7 +14,6 @@
 │   │   └── tscn.png
 │   └── images
 │       ├── avatar.jpg
-│       ├── d24d5c414cb04e21aa2d14ad246bc7ee.jpg
 │       ├── hero-character.png
 │       ├── logo.jpg
 │       ├── proyecto1.png
@@ -22,7 +21,8 @@
 │       ├── skill2.png
 │       ├── skill3.png
 │       ├── skill4.png
-│       └── skill5.png
+│       ├── skill5.png
+│       └── skill6.png
 ├── css
 │   └── styles.css
 ├── index.html
